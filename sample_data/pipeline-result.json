@@ -1,0 +1,10 @@
+{
+  "pipeline_id": "synthetic-example",
+  "pipeline_version": "1.0.0",
+  "status": "completed",
+  "row_count": 3,
+  "summary": {
+    "non_empty_cells": 6
+  },
+  "demonstration_notice": "Synthetic demonstration only."
+}
